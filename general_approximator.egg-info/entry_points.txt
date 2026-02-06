@@ -1,0 +1,2 @@
+[console_scripts]
+general-approximator = general_approximator.cli:main

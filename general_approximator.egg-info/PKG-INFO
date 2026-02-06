@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: general_approximator
+Version: 0.1.0
+Summary: A basic machine learning tool for approximating outputs from JSON datasets
+Author: 
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.24.0
+Requires-Dist: torch>=2.0.0
+Requires-Dist: scikit-learn>=1.3.0
+Requires-Dist: matplotlib>=3.7.0
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

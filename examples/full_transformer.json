@@ -1,0 +1,6 @@
+[
+  {"interval_days": 14, "loss_computation_window": 126, "forward_horizon": 90, "context_window": 200, "initial_training_period": 256, "batch_size": 64, "use_state": true, "use_amp": true, "include_ttm_pe_ratio": true, "num_fundamentals": 5, "num_tickers" :78, "hidden_dim": 256, "num_layers": 4, "num_heads": 8, "output": 2314},
+  {"interval_days": 14, "loss_computation_window": 126, "forward_horizon": 90, "context_window": 200, "initial_training_period": 256, "batch_size": 64, "use_state": true, "use_amp": true, "include_ttm_pe_ratio": true, "num_fundamentals": 5, "num_tickers": 78, "hidden_dim": 512, "num_layers": 5, "num_heads": 8, "output": 3150},
+  {"interval_days": 14, "loss_computation_window": 126, "forward_horizon": 90, "context_window": 200, "initial_training_period": 256, "batch_size": 64, "use_state": true, "use_amp": true, "include_ttm_pe_ratio": true, "num_fundamentals": 5, "num_tickers":56, "hidden_dim": 1024, "num_layers": 4, "num_heads": 8, "output": 4020}
+
+]
